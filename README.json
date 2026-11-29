@@ -202,7 +202,7 @@
             "open_issues": 7,
             "owner": "firebase",
             "repo": "firebaseui-web",
-            "stars": 4888,
+            "stars": 4887,
             "topics": []
           },
           "first_seen": "2026-08-28T12:20:00.021Z"
@@ -390,11 +390,11 @@
             "id": 213915094,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-12T02:05:37Z",
-            "open_issues": 94,
+            "last_commit": "2026-11-29T07:52:34Z",
+            "open_issues": 95,
             "owner": "GitLiveApp",
             "repo": "firebase-kotlin-sdk",
-            "stars": 1735,
+            "stars": 1734,
             "topics": [
               "firebase",
               "firebase-auth",
@@ -598,32 +598,6 @@
         },
         {
           "node_type": "item",
-          "title": "🔌 Apollo Link Firebase",
-          "description": "Provides a local GraphQL interface to RealtimeDB. DB syncs locally to device, Apollo Link provides querying into the local DB.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": ":fire: :link: apollo-link-firebase provides you a simple way to use Firebase with graphQL.",
-            "homepage": null,
-            "id": 123557208,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2019-05-08T14:38:51Z",
-            "open_issues": 2,
-            "owner": "CannerCMS",
-            "repo": "apollo-link-firebase",
-            "stars": 403,
-            "topics": [
-              "apollo-client",
-              "apollo-link",
-              "firebase",
-              "graphql"
-            ]
-          },
-          "first_seen": "2026-08-28T12:20:00.021Z"
-        },
-        {
-          "node_type": "item",
           "title": "🔌 Firebase Dart",
           "description": "Dart wrapper for Firebase.",
           "children": [],
@@ -640,6 +614,32 @@
             "repo": "firebase-dart",
             "stars": 402,
             "topics": []
+          },
+          "first_seen": "2026-08-28T12:20:00.021Z"
+        },
+        {
+          "node_type": "item",
+          "title": "🔌 Apollo Link Firebase",
+          "description": "Provides a local GraphQL interface to RealtimeDB. DB syncs locally to device, Apollo Link provides querying into the local DB.",
+          "children": [],
+          "repo_info": {
+            "archived": true,
+            "description": ":fire: :link: apollo-link-firebase provides you a simple way to use Firebase with graphQL.",
+            "homepage": null,
+            "id": 123557208,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2019-05-08T14:38:51Z",
+            "open_issues": 2,
+            "owner": "CannerCMS",
+            "repo": "apollo-link-firebase",
+            "stars": 402,
+            "topics": [
+              "apollo-client",
+              "apollo-link",
+              "firebase",
+              "graphql"
+            ]
           },
           "first_seen": "2026-08-28T12:20:00.021Z"
         },
@@ -917,7 +917,7 @@
             "open_issues": 89,
             "owner": "firebase",
             "repo": "flutterfire",
-            "stars": 9279,
+            "stars": 9280,
             "topics": [
               "dart",
               "firebase",
@@ -1111,7 +1111,7 @@
                 "open_issues": 11,
                 "owner": "firebase",
                 "repo": "FirebaseUI-Android",
-                "stars": 4814,
+                "stars": 4815,
                 "topics": [
                   "android",
                   "firebase",
@@ -1216,7 +1216,7 @@
                 "open_issues": 2,
                 "owner": "firebase",
                 "repo": "FirebaseUI-iOS",
-                "stars": 1594,
+                "stars": 1595,
                 "topics": [
                   "firebase",
                   "ios"
@@ -1310,7 +1310,7 @@
             "id": 71274659,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T04:49:35Z",
+            "last_commit": "2026-11-29T04:49:50Z",
             "open_issues": 15,
             "owner": "firebase",
             "repo": "functions-samples",
@@ -1512,10 +1512,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2024-11-23T19:46:34Z",
-            "open_issues": 90,
+            "open_issues": 91,
             "owner": "buildship-ai",
             "repo": "rowy",
-            "stars": 6846,
+            "stars": 6845,
             "topics": [
               "airtable",
               "airtable-alternative",
@@ -1556,7 +1556,7 @@
             "open_issues": 1114,
             "owner": "firebase",
             "repo": "firebase-tools",
-            "stars": 4493,
+            "stars": 4494,
             "topics": []
           },
           "first_seen": "2026-08-28T12:20:00.021Z"
@@ -2039,7 +2039,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:31:21.165Z",
+    "last_updated": "2026-11-29T08:02:14.879Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔥 List of Firebase talks, tools, examples & articles! Translations in  🇬🇧 🇷🇺 Contributions welcome!",
